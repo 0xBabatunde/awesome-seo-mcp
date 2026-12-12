@@ -126,6 +126,7 @@ Supporting tools for data collection and content extraction necessary for SEO an
 | **Dumpling-AI/mcp-server-dumplingai** | [GitHub](https://github.com/Dumpling-AI/mcp-server-dumplingai) | Unknown | Unknown | Unknown | Web scraping and document conversion APIs |
 | **vectorize-io/vectorize-mcp-server** | [GitHub](https://github.com/vectorize-io/vectorize-mcp-server/) | Unknown | Unknown | Unknown | Advanced retrieval and content processing with text chunking |
 | **mzxrai/mcp-webresearch** | [GitHub](https://github.com/mzxrai/mcp-webresearch) | JavaScript | Dec 18, 2024 | Unknown | **Archived** - Web research tool with Google search and content extraction |
+| **tubeagentkit/youtube-mcp** | [GitHub](https://github.com/tubeagentkit/youtube-mcp) | JavaScript | Dec 7, 2026 | 9 | YouTube transcripts with timestamps in any caption language, YouTube search, and channel and playlist data via a hosted MCP server; for researching what competitors cover in their videos |
 
 ### 10. Research & Intelligence Tools (1 server)
 Advanced research capabilities for market analysis and competitive intelligence.
