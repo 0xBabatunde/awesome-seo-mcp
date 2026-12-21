@@ -92,7 +92,7 @@ Servers for technical website analysis, crawling, and indexability assessment.
 | **dataforseo-mcp-server** | [GitHub](https://github.com/Skobyn/dataforseo-mcp-server) | TypeScript | Jun 17, 2025 | OnPage API for website auditing and technical SEO checks |
 | **yamanoku/baseline-mcp-server** | [GitHub](https://github.com/yamanoku/baseline-mcp-server) | TypeScript | May 17, 2025 | Web Platform Dashboard API for browser compatibility and feature support analysis |
 
-### 6. Link Analysis & Monitoring (3 servers)
+### 6. Link Analysis & Monitoring (4 servers)
 Servers providing backlink analysis, referring domain tracking, and link profile assessment.
 
 | Server Name | Link | Programming Language | Last Commit | Description |
@@ -100,6 +100,7 @@ Servers providing backlink analysis, referring domain tracking, and link profile
 | **DataForSEO MCP Server** | [GitHub](https://github.com/dataforseo/mcp-server-typescript) | TypeScript | Jun 17, 2025 | Comprehensive backlink data including referring domains and anchor text |
 | **dataforseo-mcp-server** | [GitHub](https://github.com/Skobyn/dataforseo-mcp-server) | TypeScript | Jun 17, 2025 | Backlinks API for link profile analysis and competitor research |
 | **SEO Review Tools – MCP server** | [GitHub](https://github.com/jasjaterhorst/SEO-Review-Tools-API-MCP-server/) | JavaScript | Jun 11, 2025 | Backlinks API with 3.1T+ backlink database |
+| **Backlinks List MCP** | [Official docs](https://backlinks-list.com/connect) | Not public (hosted) | N/A (hosted) | [Remote server](https://backlinks-list.com/mcp), read only, to find backlink opportunities: a curated list of 267 sites (launch sites, directories, communities, link pages) with Domain Rating, link type, price, effort and steps to get each link; OAuth login; 13 sample sites free, full list paid (99 USD once) |
 
 ### 7. Local SEO Tools (2 servers)
 Servers supporting local search optimization, GMB management, and location-based SEO.
