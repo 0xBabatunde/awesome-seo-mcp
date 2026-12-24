@@ -127,12 +127,13 @@ Supporting tools for data collection and content extraction necessary for SEO an
 | **vectorize-io/vectorize-mcp-server** | [GitHub](https://github.com/vectorize-io/vectorize-mcp-server/) | Unknown | Unknown | Unknown | Advanced retrieval and content processing with text chunking |
 | **mzxrai/mcp-webresearch** | [GitHub](https://github.com/mzxrai/mcp-webresearch) | JavaScript | Dec 18, 2024 | Unknown | **Archived** - Web research tool with Google search and content extraction |
 
-### 10. Research & Intelligence Tools (1 server)
+### 10. Research & Intelligence Tools (2 servers)
 Advanced research capabilities for market analysis and competitive intelligence.
 
 | Server Name | Link | Programming Language | Last Commit | Description |
 |---|---|---|---|---|
 | **reading-plus-ai/mcp-server-deep-research** | [GitHub](https://github.com/reading-plus-ai/mcp-server-deep-research) | Python | Mar 25, 2025 | Autonomous deep research with structured reporting and citation management |
+| **CiteGuild MCP** | [Official docs](https://citeguild.com/blog/find-sources-ai-writing#search-with-mcp) | Python | Dec 24, 2026 | Hosted remote server that searches articles from member sites, indexed from their sitemaps, so writing agents can find relevant sources and editors can choose contextual links; OAuth or API key, free membership through a waitlist |
 
 
 ## Contributing
