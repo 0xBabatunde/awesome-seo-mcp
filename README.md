@@ -1,5 +1,6 @@
 # Awesome SEO MCP
 
+'- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local hygiene CLI and MCP server for coding agents: secret scanning, forbidden-pattern gates, lint/test checks, and destructive-command interception.'
 A project focused on Model Context Protocol (MCP) and its applications in Search Engine Optimization (SEO).
 
 ## Table of Contents
