@@ -112,7 +112,7 @@ Servers supporting local search optimization, GMB management, and location-based
 ### 8. Performance Monitoring (0 servers)
 No dedicated performance monitoring servers were identified in the current MCP ecosystem for SEO purposes.
 
-### 9. Web Scraping & Data Extraction (11 servers)
+### 9. Web Scraping & Data Extraction (12 servers)
 Supporting tools for data collection and content extraction necessary for SEO analysis.
 
 | Server Name | Link | Programming Language | Last Commit | Stars | Description |
@@ -126,6 +126,7 @@ Supporting tools for data collection and content extraction necessary for SEO an
 | **Dumpling-AI/mcp-server-dumplingai** | [GitHub](https://github.com/Dumpling-AI/mcp-server-dumplingai) | Unknown | Unknown | Unknown | Web scraping and document conversion APIs |
 | **vectorize-io/vectorize-mcp-server** | [GitHub](https://github.com/vectorize-io/vectorize-mcp-server/) | Unknown | Unknown | Unknown | Advanced retrieval and content processing with text chunking |
 | **mzxrai/mcp-webresearch** | [GitHub](https://github.com/mzxrai/mcp-webresearch) | JavaScript | Dec 18, 2024 | Unknown | **Archived** - Web research tool with Google search and content extraction |
+| **transcriptfeed/transcriptfeed-mcp** | [GitHub](https://github.com/transcriptfeed/transcriptfeed-mcp) | TypeScript | Dec 28, 2026 | 0 | Read-only YouTube transcript, RAG chunking, metadata, comment, search, playlist, and RSS MCP server (`https://transcriptfeed.com/mcp`, Official Registry `io.github.transcriptfeed/transcriptfeed-mcp`) |
 
 ### 10. Research & Intelligence Tools (1 server)
 Advanced research capabilities for market analysis and competitive intelligence.
