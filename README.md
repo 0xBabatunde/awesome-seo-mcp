@@ -91,6 +91,7 @@ Servers for technical website analysis, crawling, and indexability assessment.
 | **DataForSEO MCP Server** | [GitHub](https://github.com/dataforseo/mcp-server-typescript) | TypeScript | Jun 17, 2025 | On-page SEO performance metrics and technical analysis |
 | **dataforseo-mcp-server** | [GitHub](https://github.com/Skobyn/dataforseo-mcp-server) | TypeScript | Jun 17, 2025 | OnPage API for website auditing and technical SEO checks |
 | **yamanoku/baseline-mcp-server** | [GitHub](https://github.com/yamanoku/baseline-mcp-server) | TypeScript | May 17, 2025 | Web Platform Dashboard API for browser compatibility and feature support analysis |
+| **geo-seo-audit** | [GitHub](https://github.com/tlonaiagent-maker/geo-seo-audit) | JavaScript | Jan 2, 2027 | MIT plain-HTTP CLI and stdio MCP server auditing AI-crawler robots.txt rules, llms.txt, JSON-LD, and XML sitemaps with zero API keys |
 
 ### 6. Link Analysis & Monitoring (3 servers)
 Servers providing backlink analysis, referring domain tracking, and link profile assessment.
